@@ -5,13 +5,17 @@ A small box for an indoor wall that beeps when its gas cell reacts to too much *
 It suits the fixed indoor points of cold stores with ammonia plants, water and sewage treatment, chlorine rooms, biogas and dairy plants, poultry houses, tanneries, paper mills, and stores for nitrogen or oxygen.
 
 > [!CAUTION]
-> **This is an uncertified proof of concept. It must not replace a certified gas detector.** Nobody has tested it with any gas, and nothing has been printed, wired or run on real boards yet. Do not rely on it to protect anybody.
+> **This is an uncertified proof of concept. It must not replace a certified gas detector.** Nobody has tested it with any gas. Do not rely on it to protect anybody.
 >
 > - **Never use it to decide whether somebody may enter a tank, pit, sewer, silo or other closed space.** People die there within minutes, and so do those who climb in to help. That needs a certified portable instrument, trained people and a permit.
 > - **Not for places with explosive gas or dust.** Ammonia and hydrogen sulfide can burn and explode, and this unit has no explosion protection.
 > - **Never use it to stop a machine or close a valve.** It may take minutes to warn, and a radio message can be lost.
 > - **Never test it with gas yourself**, and never make any of these gases, for example by mixing cleaning products. Such tests belong in a laboratory that is equipped for them. There is a [harmless check of the electronics](#checking-it-without-gas) below.
-> - Have someone qualified check the design and the wiring before you use it.
+
+> [!NOTE]
+> This is an open-source prototype, shared for you to build, learn from and improve. The programs are tested on a computer, and trying them on real boards is the next step. Please review the design for your own needs and use it at your own discretion. If you build one, we'd love to hear how it goes.
+>
+> **This product works with mains power or safety. Have a qualified person check it before use, and don't rely on it as your only protection.**
 
 ![The closed monitor: the cell cartridge at the back, a red test button, and the battery pack under its turning bar](docs/images/closed.png)
 
