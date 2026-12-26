@@ -17,6 +17,16 @@ It suits the fixed indoor points of cold stores with ammonia plants, water and s
 
 The case is 84 × 111 × 24 mm, and 33 mm at the cartridge.
 
+The monitor's circuit board:
+
+![Top and bottom of the monitor's circuit board, without the two radio boards](docs/images/pcb.png)
+
+![The monitor's circuit board with the two radio boards, the buzzer and the plugs](docs/images/pcb_assembled.png)
+
+The cartridge's board:
+
+![Top and bottom of the small cartridge board, with its 7-pin socket](docs/images/pcb_cartridge.png)
+
 ## If it sounds, or if people feel ill
 
 Behave as if the gas were real, also when you think that it is a false alarm. Your site's own emergency plan comes first. Without one:
@@ -177,11 +187,7 @@ The radio board uses D1 to D5 and D8 to D10, so leave those free. The currents h
 
 ## Circuit boards
 
-![Top and bottom of the monitor's circuit board, without the two radio boards](docs/images/pcb.png)
-
-![The monitor's circuit board with the two radio boards, the buzzer and the plugs](docs/images/pcb_assembled.png)
-
-![Top and bottom of the small cartridge board, with its 7-pin socket](docs/images/pcb_cartridge.png)
+The pictures of the boards are [at the top of this page](#gas-cell-monitor).
 
 The large board replaces the wiring in the case. The small one, 23 × 19 mm, goes into each cartridge. The program does not change. The pictures of the radio boards are simplified.
 
