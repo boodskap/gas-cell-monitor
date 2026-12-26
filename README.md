@@ -194,6 +194,8 @@ The large board replaces the wiring in the case. The small one, 23 × 19 mm, goe
 > [!IMPORTANT]
 > These boards have been designed and checked on a computer only. Nobody has made or tested one. Have someone qualified review them before you order them.
 
+**Try the shapes on paper first.** Print the paper templates on A4 at 100 % ("Actual size"): [Gas cell monitor board](hardware/pcb/fabrication/gas_cell_monitor_paper_template.pdf), [Gas cell cartridge board](hardware/pcb-cell/fabrication/gas_cell_cartridge_paper_template.pdf). Check the rulers, stick each page on card, cut it out and lay it where the board goes. They show the outline, the screw holes and the height, not the circuit.
+
 The circuit is the one of the wiring diagram, with these differences:
 
 - Two single amplifiers (MCP6041) take the place of the double MCP6042, and the bare ADS1115 chip that of its board.
