@@ -1,0 +1,16 @@
+partdown 3
+part "Gas cell" {
+  bought
+  designation "Electrochemical gas cell of the 4-series size, 20 mm across and 16.6 mm high"
+  mass 5 g
+  color "#e9e6dd"
+  // rough: the outside size is the usual one of 4-series cells. The places of the pins are a guess.
+  sketch can_plan on xy { can = circle(d: 20 mm) }
+  can = extrude(can_plan, 16.6 mm)
+  soft = chamfer(edges(can.top, can.sides), 0.6 mm)
+  sketch inlet_plan on can.top { inlet = circle(d: 5 mm) }
+  inlet = cut(inlet_plan, depth: 1 mm)
+  sketch pins_plan on xy { pins = repeat(circle(d: 1.5 mm), at: [[-6.7 mm, 0], [6.7 mm, 0], [0, 6.7 mm]]) }
+  pins = extrude(pins_plan, 4.5 mm, down: true)
+  frame foot = place(can.bottom, at: [0, 0])
+}

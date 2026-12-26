@@ -1,0 +1,8 @@
+Comment,Designator,Footprint,Manufacturer part or type,Description,Qty,LCSC part (choose and check),Fitted by
+100nF,C1,C_0805_2012Metric,100nF X7R 16 V 0805,"Ceramic capacitor 100nF, X7R 16 V, 0805",1,,board maker or by hand
+MONITOR,J1,JST_XH_S7B-XH-A_1x07_P2.50mm_Horizontal,S7B-XH-A,"JST XH socket, 7 pins, lying",1,,by hand
+MMBFJ177,Q1,SOT-23,MMBFJ177,"P-channel JFET, SOT-23, pins 1 D, 2 S, 3 G. Leave off for oxygen",1,,board maker or by hand
+10k,R1,R_0805_2012Metric,10k 1% 0805,"Resistor 10k, 0805",1,,board maker or by hand
+1M,R2,R_0805_2012Metric,1M 1% 0805,"Resistor 1M, 0805",1,,board maker or by hand
+0 (oxygen only),R3,R_0805_2012Metric,0 ohm 0805,Only for an oxygen cell,1,,board maker or by hand
+24LC02B,U1,SOT-23-5,24LC02BT-I/OT,"Memory of 256 bytes, SOT-23-5",1,,board maker or by hand

@@ -1,0 +1,48 @@
+{
+ "title": "Press on the vents",
+ "format": "5.159",
+ "target": 2,
+ "body": "cartridge",
+ "inputs": [
+  "cartridge.mass + clamp.mass + sensor.mass + memory.mass"
+ ],
+ "partMaterial": "PETG",
+ "madeFor": {
+  "loads": "source=d43jy822166136261;axis=z;parts=0ahjp,1,1 1q0u4,1,1 3iv3f,1,0 3pyn6,1,1 4w1e5,1,1 bpv4o,1,0 gp3ep,1,0 i603r,1,0 nk2mj,1,0 qusya,1,0 rvjac,1,0 st2mn,1,1 yk7b0,1,1 yud2a,1,1;0ahjp:contact=-39.9,-10.3,-36.3,-13.5 60.4,107.8,68.8,76.5 11.5,33.2,11.5,30.9;1q0u4:contact=-39.9,-10.3,-39.9,-10.3 60.4,107.8,60.4,107.8 11.5,33.2,11.5,23.6;3pyn6:contact=-39.9,-10.3,-32.5,-10.3 60.4,107.8,60.4,60.4 11.5,33.2,11.5,13.3;4w1e5:contact=-39.9,-10.3,-39.9,-10.3 60.4,107.8,60.4,107.8 11.5,33.2,21.6,23.6;st2mn:contact=-39.9,-10.3,-38,-12 60.4,107.8,74.5,106.2 11.5,33.2,11.5,13.9;yk7b0:contact=-39.9,-10.3,-10.3,-10.3 60.4,107.8,60.4,66.7 11.5,33.2,11.5,27.6;yud2a:contact=-39.9,-10.3,-35,-15 60.4,107.8,79.5,99.5 11.5,33.2,11.5,30.6;cartridge.mass + clamp.mass + sensor.mass + memory.mass @ cartridge.mass:g1:12.31377 clamp.mass:g1:1.276895 sensor.mass:g1:5 memory.mass:g1:4 @ cartridge.mass+clamp.mass+sensor.mass+memory.mass=22.59066;st2mn:layout=824,0,-25,90.3,11.4,29.6,47.4,21.7;0ahjp:layout=442,0,-24.9,72.7,21.2,29.6,47.4,21.7;yud2a:layout=422,0,-25,89.5,20.1,29.6,47.4,21.7;making=iyvxux;weighed=10uqyfz,jbqc2c 1aryorn,1pwshzv 1d4tzy2,qhhciq feul3z,qhhciq;#=1knmi2t",
+  "strength": "formed=",
+  "answer": "source=d43jy822166136261;axis=z;solid=1126160778;strength=648139787;up=[0,0,1];asked=4051551649;seconds=22",
+  "edges": "1al2gh3=x -27.1~-27.1 -39.1~-11.1 middle min0:-28.2 min1:-26,y 89.5~89.5 61.2~107 middle min2:93.6 max3:85.4,z 33.2~33.2 33.2~33.2 near min:33.2 min:33.2|vents flat [-1,0,0] from [-28.2,85.4,31.6] to [-28.2,93.6,33.2] 0t7z-beti-100-yopp-c8os-@582j|vents flat [1,0,0] from [-26,85.4,31.6] to [-26,93.6,33.2] 0t7z-zu0h-100-5htu-cc8s-@fwxj|vents concave [0,0,-1] from [-29.1,93.6,30.6] to [-28.2,94.5,33.2] 0t7z-u10v-143-o4re-rikz-@2fdc|vents concave [0,0,-1] from [-29.1,84.5,30.6] to [-28.2,85.4,33.2] 0t7z-nt7h-143-5t3d-8cfg-@a0vl"
+ },
+ "partBox": [
+  [-39.9,60.4,11.5],
+  [-10.3,107.8,33.2]
+ ],
+ "partUp": [0,0,1],
+ "down": [0,-1,0],
+ "loadDuration": 0,
+ "temperature": "40 °C",
+ "clamps": [
+  {
+   "name": "Screw A",
+   "faces": [
+    "wells flat [0,0,1] from [-38.7,61.5,27.8] to [-33.1,67.1,27.8] 0t7z-m3x4-57-vlwo-@hal2"
+   ]
+  },
+  {
+   "name": "Screw B",
+   "faces": [
+    "wells flat [0,0,1] from [-18,100.8,27.8] to [-12.4,106.4,27.8] 0t7z-ahhc-57-0z6f-@hal2"
+   ]
+  }
+ ],
+ "forces": [
+  {
+   "name": "Thumb",
+   "faces": [
+    "cap flat [0,0,1] from [-39.1,61.2,33.2] to [-11.1,107,33.2] 0t7z-lpm3-74-@r7rw"
+   ],
+   "spot": ["-27.1 mm","89.5 mm","33.2 mm"],
+   "force": [0,0,"-20 N"]
+  }
+ ]
+}

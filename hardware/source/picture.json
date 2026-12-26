@@ -1,0 +1,45 @@
+{
+ "model": "model.json",
+ "out": "docs/images",
+ "looks": {"pack": "blue", "cover": "blue", "cartridge": "blue", "clamp": "blue", "memory": "green", "sensor": "cream", "cell": "lipo", "charger": "board", "board": "board", "buzzer": "black", "button": "red", "lock": "blue", "radio": "xiao_radio"},
+ "cutaway": {
+  "hide": ["button", "lock"],
+  "turn": {"x": 90},
+  "cut": ["case", "lid", "pack", "cover", "cartridge"],
+  "plane": {"axis": "z", "at": 19.2, "remove": "+"},
+  "view": [0.35, -1, 0.3],
+  "scene": [{"name": "wall", "box": [190, 180, 6], "at": [0, 53, -3], "look": "wall"}],
+  "labels": {
+   "sensor": ["Gas cell", "in its own vented chamber"],
+   "memory": ["Cartridge board", "keeps the calibration"],
+   "buzzer": ["Buzzer", "beeps by itself"],
+   "board": ["Measuring board", "reads and tests the cell"],
+   "radio": ["XIAO + LoRa radio", "sends the alarm"],
+   "cell": ["LiPo battery", "in the snap-out pack"],
+   "charger": ["Charger board", "USB-C"],
+   "case": ["Printed case", "three wall screws"],
+   "wall": ["Wall", "indoors"]
+  }
+ },
+ "exploded": {
+  "shift": {"lock": [28, 0, 0], "memory": [30, 0, 0]},
+  "rows": [["button", "lock"], "cartridge", ["sensor", "memory"], "clamp", "lid", ["buzzer", "board", "radio"], "pack", ["cell", "charger"], "cover", "case"],
+  "labels": {
+   "button": ["Test button", "PBS-110"],
+   "lock": ["Turning bar", "printed, holds the pack"],
+   "cartridge": ["Cell cartridge", "printed, one for each gas"],
+   "sensor": ["Gas cell", "4-series, 20 mm"],
+   "memory": ["Cartridge board", "24LC02 memory"],
+   "clamp": ["Cell clamp", "printed"],
+   "lid": ["Lid", "printed"],
+   "buzzer": ["Buzzer board", "active, 3.3 to 5 V", "l"],
+   "board": ["Measuring board", "MCP6042 and ADS1115"],
+   "radio": ["XIAO nRF52840 + LoRa", "Wio-SX1262, 865 MHz", "r"],
+   "pack": ["Battery pack shell", "printed, snaps out"],
+   "cell": ["LiPo battery", "1800 mAh, protected"],
+   "charger": ["Charger board", "TP4056, USB-C"],
+   "cover": ["Pack cover", "printed"],
+   "case": ["Case", "printed"]
+  }
+ }
+}

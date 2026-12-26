@@ -1,0 +1,53 @@
+{
+ "title": "Cell pushes on clamp",
+ "format": "5.159",
+ "target": 2,
+ "body": "clamp",
+ "inputs": [
+  "sensor.mass"
+ ],
+ "partMaterial": "PETG",
+ "madeFor": {
+  "loads": "source=d43jy822166136261;axis=z;parts=0ahjp,1,1 1q0u4,1,1 3iv3f,1,0 3pyn6,1,0 4w1e5,1,0 bpv4o,1,0 gp3ep,1,0 i603r,1,0 l7ltp,1,1 nk2mj,1,0 qusya,1,0 rvjac,1,0 yk7b0,1,0 yud2a,1,1;0ahjp:contact=-38,-12,-36.3,-13.5 74.5,106.2,74.5,76.5 9,13.9,11.5,13.9;1q0u4:contact=-38,-12,-38,-12 74.5,106.2,74.5,106.2 9,13.9,9,13.9;l7ltp:contact=-38,-12,-38,-12 74.5,106.2,74.5,106.2 9,13.9,11.5,13.9;yud2a:contact=-38,-12,-34.988,-15 74.5,106.2,79.503,99.497 9,13.9,9.5,13.9;1q0u4:material=PETG;l7ltp:material=PETG;sensor.mass @ sensor.mass:g1:5 @ sensor.mass=5;1q0u4:layout=9360,0,0.7,53.6,11.8,26,31.7,4.9;l7ltp:layout=1400,0,-25.1,84.1,22.4,26,31.7,4.9;yud2a:layout=422,0,-25,89.5,20.1,26,31.7,4.9;making=iyvxux;weighed=feul3z,qhhciq;#=jh7mhx",
+  "touches": "0=1;0:1q0u4=1;0:l7ltp=0.39;0:yud2a=0.49;1=1;1:1q0u4=1;1:l7ltp=0.4;1:yud2a=0.49;2=1;2:1q0u4=1;2:l7ltp=0.39;3=1;3:1q0u4=1;3:l7ltp=1;3:yud2a=1",
+  "strength": "formed=",
+  "answer": "source=d43jy822166136261;axis=z;solid=7210498;strength=2274956258;up=[0,0,1];asked=469330968;seconds=10"
+ },
+ "partBox": [
+  [-38,74.5,9],
+  [-12,106.2,13.9]
+ ],
+ "partUp": [0,0,1],
+ "down": [0,-1,0],
+ "loadDuration": 0,
+ "temperature": "40 °C",
+ "clamps": [
+  {
+   "name": "Screw 1",
+   "faces": [
+    "screws hole [0,0,1] from [-36.65,78.35,9] to [-34.35,80.65,11.5] 0t7z-kx01-314-b1zo-gpha-@p8lg"
+   ]
+  },
+  {
+   "name": "Screw 2",
+   "faces": [
+    "screws hole [0,0,1] from [-15.65,78.35,9] to [-13.35,80.65,11.5] 0t7z-e7qj-314-2g19-gpha-@qtuz"
+   ]
+  },
+  {
+   "name": "Screw 3",
+   "faces": [
+    "screws hole [0,0,1] from [-26.15,102.45,9] to [-23.85,104.75,11.5] 0t7z-eww0-314-b1zo-2g19-@pldu"
+   ]
+  }
+ ],
+ "forces": [
+  {
+   "name": "Cell",
+   "faces": [
+    "ring flat [0,0,1] from [-34.9,79.6,13.9] to [-15.1,99.4,13.9] 0t7z-lpm3-25-@ou4s"
+   ],
+   "force": [0,0,"-20 N"]
+  }
+ ]
+}

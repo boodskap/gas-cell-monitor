@@ -1,0 +1,17 @@
+partdown 3
+part "Amplifier and converter board" {
+  bought
+  designation "Prototype board with holes, about 34 x 30 mm, with the amplifiers and the ADS1115 converter board"
+  mass 7 g
+  color "#3f7a4d"
+  param x = 34 mm in 20..36 mm "Length"
+  param y = 30 mm in 20..30 mm "Width"
+  sketch plan on xy { outline = rect(x, y, corner: 0.5 mm) }
+  board = extrude(plan, 1.6 mm)
+  // rough: the chip in its socket. The small parts around it are left out.
+  sketch chip_plan on board.top { chip = rect(10 mm, 8 mm, center: [0, -9.5 mm]) }
+  chip = extrude(chip_plan, 9 mm)
+  sketch module_plan on board.top { module = rect(28 mm, 17.5 mm, center: [0, 5.5 mm]) }
+  module = extrude(module_plan, 4 mm)
+  frame foot = place(board.bottom, at: [0, 0])
+}

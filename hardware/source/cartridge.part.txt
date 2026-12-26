@@ -1,0 +1,60 @@
+partdown 3
+part "Cell cartridge" {
+  material "PETG"
+  color "#4f8a96"
+  made by print(walls: 4, infill: 40)
+  or made by print(walls: 4, infill: 40), material "ASA"
+  // rough: 4-series cells are about 20 mm across and 16.6 mm high. Measure yours.
+  param cell_d = 20 mm in 19.5..20.4 mm "Cell diameter"
+  param cell_h = 16.6 mm in 15..17 mm "Cell height"
+  let cell_at = [-25 mm, 89.5 mm]
+  let top_z = 33.2 mm
+  let cell_top = 30.6 mm
+
+  // Cap that lies on the lid
+  sketch cap_plan on xy(23.6 mm) { cap = rect(29.6 mm, 47.4 mm, center: [-25.1 mm, 84.1 mm], corner: 4 mm) }
+  cap = extrude(cap_plan, top_z - 23.6 mm)
+  cap_edge = chamfer(edges(cap.top, cap.sides), 0.8 mm)
+  // Tube for the cell, ears for the clamp's screws, and rails for the memory board, all below the lid
+  let ears = [[-35.5 mm, 79.5 mm, 11.5 mm], [-14.5 mm, 79.5 mm, 11.5 mm], [-25 mm, 103.6 mm, 11.5 mm]]
+  sketch body_plan on xy(11.5 mm) {
+    tube = circle(d: cell_d + 3.6 mm, center: cell_at)
+    left_ear = rect(5.2 mm, 5.2 mm, center: [-35.4 mm, 79.5 mm], corner: 1 mm)
+    right_ear = rect(5.2 mm, 5.2 mm, center: [-14.6 mm, 79.5 mm], corner: 1 mm)
+    left_web = rect(5 mm, 5 mm, center: [-34.4 mm, 83.4 mm])
+    right_web = rect(5 mm, 5 mm, center: [-15.6 mm, 83.4 mm])
+    back_ear = rect(5.2 mm, 6 mm, center: [-25 mm, 103.2 mm], corner: 1 mm)
+    rails = rect(2 mm, 6.6 mm, center: [-36.4 mm, 76.1 mm]) + rect(2 mm, 6.6 mm, center: [-13.4 mm, 76.1 mm])
+    body = tube + left_ear + right_ear + left_web + right_web + back_ear + rails
+  }
+  body = extrude(body_plan, 13 mm)
+  // Bore for the cell. A rim at the top keeps the cell in and its opening free
+  sketch bore_plan on xy(cell_top) { bore = circle(d: cell_d + 0.5 mm, center: cell_at) }
+  bore = cut(bore_plan, depth: cell_top - 11.5 mm)
+  sketch mouth_plan on xy(cell_top + 1 mm) { mouth = circle(d: 11 mm, center: cell_at) }
+  mouth = cut(mouth_plan, depth: 1 mm)
+  // Slots that let the air in to the cell
+  sketch vents_plan on cap.top { slots = repeat(rect(2 mm, 10 mm, corner: 0.9 mm), at: [[-29.2 mm, 89.5 mm], [-25 mm, 89.5 mm], [-20.8 mm, 89.5 mm]]) }
+  vents = cut(vents_plan, depth: 4 mm)
+  // Room for the memory board and its wires, between the rails
+  sketch room_plan on xy(31.1 mm) {
+    parts = rect(21 mm, 7.4 mm, center: [-24.9 mm, 73.2 mm])
+    board = rect(23.2 mm, 1.9 mm, center: [-24.9 mm, 75.7 mm])
+    room = parts + board
+  }
+  // why: 1.2 mm stays free behind the board for the solder points of its socket, which are cut short
+  board_room = cut(room_plan, depth: 19.6 mm)
+  // Screws of the cartridge, sunk so that the front is smooth
+  sketch wells_plan on cap.top { wells = repeat(circle(d: 5.6 mm), at: [[-35.9 mm, 64.3 mm], [-15.2 mm, 103.6 mm]]) }
+  wells = cut(wells_plan, depth: 5.4 mm)
+  screws = hole(cap.bottom, at: [[-35.9 mm, 64.3 mm, 23.6 mm], [-15.2 mm, 103.6 mm, 23.6 mm]], d: 2.9 mm)
+  // Pilot holes for the clamp's M2 x 8 screws
+  ear_pilots = hole(body.start, at: ears, d: 1.6 mm, depth: 8 mm)
+  // Shallow field for a label with the gas and the date of the last calibration
+  sketch label_plan on cap.top { label = rect(20 mm, 11 mm, center: [-22.2 mm, 69.4 mm], corner: 1 mm) }
+  label = cut(label_plan, depth: 0.4 mm)
+
+  frame cell_seat = place(origin: [-25 mm, 89.5 mm, cell_top - cell_h], z: [0, 0, 1])
+  frame home = place(origin: [0, 0, 0], z: [0, 0, 1])
+  frame print_bed = place(cap.top, at: [-25 mm, 84.6 mm])
+}
